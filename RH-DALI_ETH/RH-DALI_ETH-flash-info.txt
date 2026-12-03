@@ -1,7 +1,7 @@
 device=RH-DALI_ETH
 chip=esp32s3
 flash_size=8MB
-tag=RH-DALI_ETH-v1.2.16
-version=1.2.16
-source_tag=v1.2.16
+tag=RH-DALI_ETH-v1.2.17
+version=1.2.17
+source_tag=5d3e103e3448113a61ec80d6497a8a940c2f8aff
 addresses=0x0:bootloader,0x8000:partitions,0xe000:boot_app0,0x10000:firmware,0x670000:littlefs
