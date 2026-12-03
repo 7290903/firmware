@@ -1,9 +1,1 @@
-{
-    "version":  "1.2.19",
-    "device":  "RH-DALI_ETH",
-    "branch":  "main",
-    "path":  "RH-DALI_ETH",
-    "filesystem":  "RH-DALI_ETH-littlefs.bin",
-    "tag":  "RH-DALI_ETH-v1.2.19",
-    "firmware":  "RH-DALI_ETH-firmware.bin"
-}
+{"version":"1.2.20","tag":"RH-DALI_ETH-v1.2.20","device":"RH-DALI_ETH"}
