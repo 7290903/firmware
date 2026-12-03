@@ -1,4 +1,4 @@
 device=RH-DALI_ETH
-version=1.2.15
-tag=RH-DALI_ETH-v1.2.15
+version=1.2.16
+tag=RH-DALI_ETH-v1.2.16
 
