@@ -1,10 +1,10 @@
-# RH-DALI_ETH
+﻿# RH-DALI_ETH
 
 Прошивки шлюза **RunHouse DALI ETH** (Waveshare ESP32-S3-ETH + Pico-DALI2).
 
-В этой папке лежат **актуальные бинарники** (копия последнего релиза). Для OTA предпочтительнее скачивать из [GitHub Releases](https://github.com/7290903/firmware/releases/tag/RH-DALI_ETH-v1.1.0) — там же история версий.
+В этой папке лежат **актуальные бинарники** (копия последнего релиза). Для OTA предпочтительнее скачивать из [GitHub Releases](https://github.com/7290903/firmware/releases/tag/RH-DALI_ETH-v1.2.9) — там же история версий.
 
-## Текущая версия: v1.1.0
+## Текущая версия: v1.2.9
 
 | Файл | Назначение | Flash offset |
 |------|------------|--------------|
@@ -16,9 +16,9 @@
 
 ### Скачать с Release
 
-- [RH-DALI_ETH-firmware.bin](https://github.com/7290903/firmware/releases/download/RH-DALI_ETH-v1.1.0/RH-DALI_ETH-firmware.bin)
-- [RH-DALI_ETH-littlefs.bin](https://github.com/7290903/firmware/releases/download/RH-DALI_ETH-v1.1.0/RH-DALI_ETH-littlefs.bin)
-- [Страница релиза](https://github.com/7290903/firmware/releases/tag/RH-DALI_ETH-v1.1.0)
+- [RH-DALI_ETH-firmware.bin](https://github.com/7290903/firmware/releases/download/RH-DALI_ETH-v1.2.9/RH-DALI_ETH-firmware.bin)
+- [RH-DALI_ETH-littlefs.bin](https://github.com/7290903/firmware/releases/download/RH-DALI_ETH-v1.2.9/RH-DALI_ETH-littlefs.bin)
+- [Страница релиза](https://github.com/7290903/firmware/releases/tag/RH-DALI_ETH-v1.2.9)
 
 ## Прошивка
 
