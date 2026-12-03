@@ -1,7 +1,4 @@
 device=RH-DALI_ETH
-chip=esp32s3
-flash_size=8MB
-version=1.2.14
-tag=RH-DALI_ETH-v1.2.14
-source=local-publish
+version=1.2.15
+tag=RH-DALI_ETH-v1.2.15
 
