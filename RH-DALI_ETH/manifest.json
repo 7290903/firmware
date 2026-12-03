@@ -1,1 +1,17 @@
-{"version":"1.2.23","tag":"RH-DALI_ETH-v1.2.23","device":"RH-DALI_ETH"}
+{
+    "version":  "1.2.24",
+    "device":  "RH-DALI_ETH",
+    "files":  {
+                  "littlefs":  "RH-DALI_ETH-littlefs.bin",
+                  "firmware":  "RH-DALI_ETH-firmware.bin",
+                  "bootloader":  "bootloader.bin",
+                  "partitions":  "partitions.bin"
+              },
+    "sizes":  {
+                  "littlefs":  1572864,
+                  "firmware":  1136928
+              },
+    "tag":  "RH-DALI_ETH-v1.2.24",
+    "flash_size":  "8MB",
+    "chip":  "esp32s3"
+}
